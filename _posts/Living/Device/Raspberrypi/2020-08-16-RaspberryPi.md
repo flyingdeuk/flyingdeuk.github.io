@@ -7,7 +7,7 @@ tags: [usefulthing, linux, raspberrypi]
 pin:
 ---
 
-## [`새로운 도전 라즈베리파이 OS 64bit 재설치 with OpenMediaVault Season 2`]() -> Click
+# [`새로운 도전 라즈베리파이 OS 64bit 재설치 with OpenMediaVault Season 2`](/posts/64bitRaspberryPi) -> Click
 
 
 ![pi](/img/living/pi/pi.jpg)
@@ -57,6 +57,8 @@ pin:
 
 - ### [Raspberry Pi Storage Mount - USB / SD Card Memory 재부팅시 자동 Mount 하기](/posts/Pi-mount/)
 
+---------
+
 ## 미디어/파일 서버 설정
 
 - ### [Raspberry Pi DLNA/UPnP - 라즈베리파이 DLNA/UPnP 미디어 서버로 사용하기(by minidlna)](/posts/Pi-dlna/)
@@ -67,6 +69,8 @@ pin:
 
 - ### [Raspberry Pi transmission - 라즈베리파이 토렌트(Torrent) 머신으로 사용하기(by transmission-daemon)](/posts/Pi-trans/)
   #### - [Raspberry Pi transmission - Transmission-Daemon 소유권(권한) 문제 해결법](/posts/Pi-trans-own/)
+
+----------
 
 ## 미디어 센터 설정
 

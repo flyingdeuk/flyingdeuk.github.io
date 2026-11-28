@@ -1,5 +1,5 @@
 ---
-title: Raspberry Pi 4B(4GB) - 라즈베리파이 OS 64bit로 이사하기 <2026.11 Updated>
+title: Raspberry Pi 4B(4GB) Season 2 - 라즈베리파이 OS 64bit로 이사하기 (Feat. OpenMediaVault + Jellyfin + Immich) <2026.11 Updated>
 author: FlyingDeuk
 date: 2026-11-05 
 categories: [Living, Device]
@@ -22,9 +22,9 @@ pin:
   - 가능하면 데스크탑 도움없이 CLI로 모든 것을 해보고 싶음. 
 - OpenMediaVault : 파일 관리를 조금 더 고급스럽게 NAS 처럼 사용해보기
 - DOCKER : DOCKER 설치해서 새로운 어플들 운영해보기
-  - Transmisstion
-  - Photo Backup
-  - 영화 스트리밍 
+  - Jellyfin (영화 스트리밍)
+  - Immich (Photo Backup)
+
 
 ----------------
 
