@@ -14,7 +14,7 @@ timezone: Asia/Seoul
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Flying with Tools # the main title
+title: Flying With Tools # the main title
 
 tagline: Flying + Coding + Living # it will display as the subtitle
 
@@ -26,25 +26,24 @@ description: >- # used by seo meta and the atom feed
 url: "https://flyingdeuk.github.io"
 
 github:
-  username: flyingdeuk # change to your GitHub username
+  username: flyingdeuk  # change to your GitHub username
 
 twitter:
-  username: flyingdeuk # change to your Twitter username
+  username: flyingdeuk  # change to your Twitter username
 
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: FlyingDeuk
+  name: FlyingDeuk 
   email: deukhcho@gmail.com # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/flyingdeuk # change to your Twitter homepage
-    - https://github.com/flyingdeuk # change to your GitHub homepage
+    - https://twitter.com/flyingdeuk  # change to your Twitter homepage
+    - https://github.com/flyingdeuk  # change to your GitHub homepage
     # Uncomment below to add more social links
     - https://www.facebook.com/deukhyeon.cho.545
     # - https://www.linkedin.com/in/username
-    - https://www.instagram.com/flyingdeuk
 
 # Site Verification Settings
 webmaster_verifications:
@@ -62,6 +61,15 @@ webmaster_verifications:
 analytics:
   google:
     id: 'G-6BEZ3M0LPF' # fill in your Google Analytics ID
+    pv:
+      # The Google Analytics pageviews switch.
+      # DO NOT enable it unless you know how to deploy the Google Analytics superProxy.
+      enabled: false
+      # the next options only valid when `google_analytics.pv` is enabled.
+      proxy_url: ''
+      proxy_endpoint: ''
+      cache: false  # pv data local cache, good for the users from GFW area.
+
   goatcounter:
     id: # fill in your GoatCounter ID
   umami:
