@@ -29,8 +29,8 @@ description: "라즈베리파이 두번째 도전기..."
 
 ----------------
 
-> RESERVED 
-{: .prompt.tip }
+> `RESERVED` tip 
+{: .prompt-tip }
 
 -----------
 
