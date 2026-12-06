@@ -4,5 +4,14 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip }
+## The Things What I did, do, will do.
+
+
+- ### Flying is `Professional`.
+> Working with Koreanair.
+
+- ### Coding is `Amateur`.
+> Studying Web and Python.
+
+- ### Living is `Hero`.
+> In Analog by Digital.
