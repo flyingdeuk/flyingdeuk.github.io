@@ -1,10 +1,11 @@
 ---
 title: Raspberry Pi 4B(4GB) Season 1 - 라즈베리파이 작지만 강력한 성능의 미니 컴퓨터 <2026.11 Updated>
-date: 2020-08-16 20:55:00 +0800
+date: 2020-08-16 
 categories: [Living, Device]
 tags: [usefulthing, linux, raspberrypi]
 pin:
 ---
+
 
 # [`새로운 도전 라즈베리파이 OS 64bit 재설치 with OpenMediaVault Season 2`](/posts/64bitRaspberryPi) -> Click
 
