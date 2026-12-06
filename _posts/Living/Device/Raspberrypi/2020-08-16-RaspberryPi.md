@@ -1,6 +1,5 @@
 ---
 title: Raspberry Pi 4B(4GB) Season 1 - 라즈베리파이 작지만 강력한 성능의 미니 컴퓨터 <2026.11 Updated>
-author: FlyingDeuk
 date: 2020-08-16 20:55:00 +0800
 categories: [Living, Device]
 tags: [usefulthing, linux, raspberrypi]
