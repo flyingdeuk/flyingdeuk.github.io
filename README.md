@@ -1,39 +1,27 @@
-# Chirpy Starter
+## FlyingDeuk Blog 소개
 
-[![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
-[![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+### Github Page
 
-A minimal, ready-to-use template for creating a blog with the [**Chirpy**][chirpy] Jekyll theme. Get up and running in minutes with all critical files pre-configured.
+static web 페이지를 무료로 제공하는 Github의 pages 서비스를 이용하여 작성하게 되었음.
+다른 naver, daum, tistory등의 블로그에 비해 자유도가 높을 거라 생각이 들고 web의 공부와 적용에 좋을 듯하여 선택하게 되었음.
 
-## Why This Starter Exists
+Github Page에 web의 모든 기술들을 적용하여 개인 블로그를 완성하기에는 아직 능력이 모자라 ruby로 작성된 jekyll theme의 힘을 빌려 시작하게 되었음
 
-When installing Chirpy through [RubyGems.org][gem], Jekyll can only read a subset of theme files (`_data`, `_layouts`, `_includes`, `_sass`, `assets`) and limited `_config.yml` options from the gem. As a result, users cannot enjoy the full out-of-the-box experience that Chirpy offers.
+[jekyll theme link](http://jekyllthemes.org)
 
-To unlock all features, the following files must be present in your Jekyll site:
+### Github Page Jekyll theme (Chirpy theme)
 
-```shell
-.
-├── _config.yml
-├── _plugins
-├── _tabs
-└── index.html
-```
+[Chirpy theme 소개 페이지 link](http://jekyllthemes.org/themes/jekyll-theme-chirpy/)
 
-This starter bundles those files from the latest **Chirpy** release along with a [CD][CD] workflow, so you can start writing immediately.
+[Chirpy Github link](https://github.com/cotes2020/jekyll-theme-chirpy)
 
-## Usage
+[Live Demo »](https://chirpy.cotes.info)
 
-Check out the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
+여러개의 category로 blog의 내용을 정리하고 검색할 수 있는 theme 중에 chirpy theme 를 결정하고 적용하게 되었음.
 
-## Contributing
+세부적인 설정법은 원작자의 page를 참고하는 것이 제일 정확하고 최신 사항이라 판단됨. link는 위의 내용 참조.
 
-This repository is automatically updated with new releases from the theme repository. If you encounter any issues or want to contribute to its improvement, please visit the [theme repository][chirpy] to provide feedback.
+p.s - 원작자인 Cotes Chung에게 감사한 마음을 전한다.
+      Thanks to Cotes Chung!!
 
-## License
-
-This work is published under [MIT][mit] License.
-
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+      
