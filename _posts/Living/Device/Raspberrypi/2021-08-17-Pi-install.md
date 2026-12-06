@@ -1,6 +1,6 @@
 ---
 title: Raspberry Pi Install - 라즈베리파이 OS 설치법 (모니터, 키보드 없이)
-date: 2021-08-17 20:55:00 +0800
+date: 2021-08-17 
 categories: [Living]
 tags: [usefulthing, linux, raspberrypi]
 pin:
