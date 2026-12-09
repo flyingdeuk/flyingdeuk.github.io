@@ -1,13 +1,13 @@
 ---
 title: Github Pages - Visual Studio Code Editor로 이사하기 (새로운 MacBook에 설정하기)
-author: FlyingDeuk
 date: 2023-03-08
 categories: [Coding, Github]
 tags: [github, usefulsite, vscode]
 pin:
+image:
+    path: /img/coding/github/vscode19.jpg
 ---
 
-![vscode](/img/coding/github/vscode19.jpg)
 
 `FlyingDeuk's`
 > Github Pages 블로그를 작성하면서 Githhub에서 운영하는 ATOM Editor를 잘 사용해 왔다... 그런데 최근 이제는 운영을 안한단다... 급하게 많이들 사용하고 있는 Visual Studio Code로 이사하면서 다시 초심으로 돌아가 설정하는 법을 한번 해본다. 

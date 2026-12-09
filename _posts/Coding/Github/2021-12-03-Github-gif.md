@@ -1,13 +1,13 @@
 ---
 title: Github Pages GIF - 깃허브 페이지 블로그에 동영상 삽입하기 (by cloudconvert)
-author: FlyingDeuk
-date: 2021-12-03 20:55:00 +0800
+date: 2021-12-03 
 categories: [Coding, Github]
 tags: [github, usefulsite]
 pin:
+image:
+    path: /img/living/site/mp4togif1.jpg
 ---
 
-![mp4togif](/img/living/site/mp4togif1.jpg)
 
 `FlyingDeuk's`
 > Github Page 블로그는 동영상을 지원하지 않아 찾아본 결과이다. <br>

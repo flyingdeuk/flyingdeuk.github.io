@@ -4,9 +4,10 @@ date: 2021-07-30
 categories: [Coding, Github]
 tags: [github, usefulsite]
 pin:
+image:
+    path: /img/coding/github/typora1.jpg
 ---
 
-![typora](/img/coding/github/typora1.jpg)
 
 `FlyingDeuk's`
 > Github Pages에 블로그를 올리기 시작하면서 ATOM으로 Markdown 형식의 글을 쓰다가 보니 Markdown Preview의 기능상 불편함이 있었고 맥북이 오래되다가 보니 리소스도 딸리는 거 같아서 검색결과 사용해본 Typora Editor의 img 파일 연결법이다.
