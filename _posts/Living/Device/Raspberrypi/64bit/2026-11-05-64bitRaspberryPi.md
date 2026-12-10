@@ -5,7 +5,7 @@ categories: [Living]
 tags: [usefulthing, linux, raspberrypi]
 pin:
 image:
-  path: img/living/pi/pi.jpg
+  path: img/living/pi/pi_2nd.png
 description: "라즈베리파이 두번째 도전기..."
 ---
 
