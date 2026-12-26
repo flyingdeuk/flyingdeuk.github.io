@@ -4,9 +4,11 @@ date: 2021-07-20
 categories: [Coding, Linux]
 tags: [linux]
 pin:
+image:
+    path: /img/coding/linux/command.jpg
+
 ---
 
-![command](/img/coding/linux/command.jpg)
 
 `FlyingDeuk's`
 >리눅스에서는 물리적인 저장소를 Disk라 표시하고 Disk내의 구분은 Block으로 표시하는 듯하다. 윈도우의 Disk, Partition과 비슷한듯... 쓰는 용어 명령어들이 조금씩 다르다... 적응중...

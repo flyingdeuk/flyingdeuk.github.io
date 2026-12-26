@@ -4,6 +4,9 @@ date: 2025-01-06
 categories: [Flying, A330]
 tags: [a330, cpat]
 pin:
+image:
+    path: /img/flying/a330/cpat1.jpg
+    
 ---
 
 ![cpat](/img/flying/a330/cpat1.jpg)
@@ -13,12 +16,12 @@ pin:
 
 --------
 
-# CPaT APP 로그인 오류
+## CPaT APP 로그인 오류
 
 ![cpat](/img/flying/a330/cpat2.jpg)
 - Loading LMS data... 이란 글과 함께 원만 무한히 돌아가면서 로그인이 안된다. 
 
-## 원 더블 클릭!! 
+### 원 더블 클릭!! 
 
 > 돌아가는 원을 두번 클릭하면 로그인 페이지로 넘어갈 수 있다. 숨겨진 트릭 같은 거라는....
 

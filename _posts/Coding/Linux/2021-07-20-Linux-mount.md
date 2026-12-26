@@ -4,9 +4,11 @@ date: 2021-07-20
 categories: [Coding, Linux]
 tags: [linux]
 pin:
+image:
+    path: /img/coding/linux/command.jpg
+
 ---
 
-![command](/img/coding/linux/command.jpg)
 
 `FlyingDeuk's`
 >
@@ -29,7 +31,7 @@ $ sudo mount /dev/sda1 /home/DeukTest
 ```
 > 일반적인 경우 위와 같이 간단하게 mount가능하다.
 
-#### 특정 사용자로 Mount하기 (NTFS)
+### 특정 사용자로 Mount하기 (NTFS)
 리눅스에서 사용하는 ext4와 같은 포멧은 소유자와 권한등의 변경이 자유롭다. 하지만 NTFS의 경우는 mount시 지정하지 않으면 나중에 변경이 불가능하고 전체를 똑같이 지정할 수 밖에는 없다.
 
 ```bash
@@ -44,6 +46,7 @@ uid=1001(DeukTest) gid=1001(DeukTest) groups=1001(DeukTest),4(adm),20(dialout),2
  >ntfs Filesystem에서는 최초 마운트시에 소유자 및 소유그룹지정 및 권한 설정이 가능하다. 이후에는 불가능하고 전체 디스크에 동일하게 적용이 된다.
  <br>
 
+----------
 
 ## umount - Umount 하기
 
@@ -52,6 +55,7 @@ $ umount /dev/sda1
 ```
 >unmount는 단순하다. 해당 device를 그냥 unmount... 메모리 안전하게 제거와 비슷한 느낌??
 
+------
 
 ## fstab - 재부팅시 자동 Mount
 Mount는 GUI에서 일반적으로 이동식 Disk와 유사한 개념으로 삽입/제거의 목적으로 하드웨어를 연결한다. <br>

@@ -4,9 +4,11 @@ date: 2021-07-02
 categories: [Coding, Linux]
 tags: [linux]
 pin:
+image:
+    path: /img/coding/linux/command.jpg
+
 ---
 
-![command](/img/coding/linux/command.jpg)
 
 `FlyingDeuk's`
 >라즈베리파이를 구매하고 나서 처음으로 리눅스를 사용해봤다.  <br>국민(??)학교 시절 8비트 컴퓨터를 처음 접하면서 DOS 명령어중 dir/w가 기억나는 정도...<br>초심자로서 처음 사용하면서 궁금했던 내용들을 쓰려한다.

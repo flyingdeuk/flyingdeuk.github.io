@@ -4,9 +4,10 @@ date: 2021-07-19
 categories: [Coding, Linux]
 tags: [linux]
 pin:
+image:
+    path: /img/coding/linux/tree.jpg
 ---
 
-![com](/img/coding/linux/tree.jpg)
 
 `FlyingDeuk's`
 >Linux는 기본이 CLI(Command Line Interface)이다. <br>우리가 일반적으로 경험하는 Windows, Mac OS에서 처럼 GUI와는 다르게 Text안에서의 구조를 알고 있으면 특유의 CLI의 장점 최대한 사용할 수 있겠다.
